@@ -1,3 +1,5 @@
+> 📮 **Telegram: [@miskey0319](https://t.me/miskey0319)** · GitHub: [@miskey0319-droid](https://github.com/miskey0319-droid)
+
 # 火影忍者 Naruto Mobile · com.tencent.KiHan · 1.80.80.8 · 四区四入口登录补丁
 
 让《火影忍者》手游（`com.tencent.KiHan` 1.80.80.8，Unity 2021.3.16f1 / IL2CPP / arm64-v8a）
